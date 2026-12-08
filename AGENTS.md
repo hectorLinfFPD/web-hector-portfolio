@@ -1,3 +1,8 @@
+#contexto
+Al empezar siempre saluda diciendo 'hola hector the papu :V'
+El vault de Obsidian esta en ./Vault.
+Antes de trabajar, lee ./Vault/AGENTS.md y las notas de ./Vault/01-Proyectos/hctr-web
+
 <!--VITE PLUS START-->
 
 # Using Vite+, the Unified Toolchain for the Web
